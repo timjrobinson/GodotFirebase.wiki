@@ -10,13 +10,7 @@ The easiest way to run all of this project's unit and integration tests is from 
 alias godot='/Applications/Godot.app/Contents/MacOS/Godot'
 ```
 
-Next, change into the `plugin/` subdirectory of this repository.
-
-```bash
-cd plugin/
-```
-
-From here, the all tests can be executed and the Gut test console opened with the following command.
+Next, change into root directory of this repository. All tests can be executed and the Gut test console opened with the following command.
 
 ```bash
 godot -d -s --path $PWD addons/gut/gut_cmdln.gd
@@ -26,8 +20,8 @@ godot -d -s --path $PWD addons/gut/gut_cmdln.gd
 
 Tests exist in the following directories.
 
-- `plugin/test/unit` holds small tests of specific units/components/classes/methods.
-- `plugin/test/integration` holds large tests of the entire plugin's functionality combined.
+- `test/unit` holds small tests of specific units/components/classes/methods.
+- `test/integration` holds large tests of the entire plugin's functionality combined.
 
 Gut has an extensive API for writing tests. Recommended reading includes its [Quick Start page](https://github.com/bitwes/Gut/wiki/Quick-Start) and its [Creating Tests page](https://github.com/bitwes/Gut/wiki/Creating-Tests).
 
